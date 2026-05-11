@@ -1,0 +1,20 @@
+graph TD
+    A[المرحلة 0: إعداد بيئة التطوير] --> B[المرحلة 1: بناء النواة Core]
+    B --> C[المرحلة 2: نظام RAG + Labess]
+    C --> D[المرحلة 3: تكامل MQTT + الأجهزة]
+    
+    A1[Docker + PostgreSQL + pgvector] --> A
+    A2[FastAPI Project Structure] --> A
+    
+    B1[Restaurants API] --> B
+    B2[Devices API] --> B
+    B3[Menus API + Embeddings] --> B
+    B4[RBAC + Auth] --> B
+    
+    C1[RAG Search Engine] --> C
+    C2[Labess Integration] --> C
+    C3[Conversations + Chat API] --> C
+    
+    D1[MQTT Broker Setup] --> D
+    D2[ESP32 Integration] --> D
+    D3[TTS Integration] --> D
